@@ -1,6 +1,6 @@
 # Painel da distorção idade-série nos anos finais, Maranhão
 
-Projeto da disciplina Tópicos Avançados em Computação Aplicada 1 (PPGCC/UFMA), com dados do Censo Escolar 2025 do INEP. Autor: Osevaldo Farias. Professor: Luciano Coutinho Reis.
+Projeto da disciplina Tópicos Avançados em Computação Aplicada 1 (PPGCC/UFMA), com dados do Censo Escolar 2025 do INEP. Autor: Osevaldo Farias. Professor DSc: Luciano Coutinho Reis.
 
 O repositório traz os documentos e os notebooks das fases 1 a 4 do CRISP-DM e o painel interativo (fase 5).
 
