@@ -1,0 +1,10 @@
+# A partir da pasta entregas/painel, com o ambiente virtual ativo.
+
+# Painel interativo: rode e abra o endereço mostrado no terminal
+panel serve painel_app.py
+
+# Para abrir o navegador automaticamente
+panel serve painel_app.py --show
+
+# Versão estática: grava saidas_fase5/painel_distorcao_maranhao.html
+python painel_app.py --estatico

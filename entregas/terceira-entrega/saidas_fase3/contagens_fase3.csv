@@ -1,0 +1,13 @@
+tarefa,passo,antes,depois
+Seleção,"TDI, filtro do Maranhão",126605,9342
+Seleção,"TDI, dependência pública",9342,8555
+Seleção,"TDI, taxa dos anos finais publicada",8555,3639
+Seleção,"Censo, filtro do Maranhão",13226,13226
+Seleção,"Censo, dependência pública",13226,11817
+Seleção,"Censo, oferta dos anos finais",11817,3639
+Limpeza,células com código 88888 ou ausentes nas quantidades,41,0
+Integração,junção TDI e Censo por CO_ENTIDADE,3639,3639
+Integração,junção com a matrícula dos anos finais,3639,3639
+Formatação,base do agrupamento (perfil completo),3639,3163
+Formatação,base da regressão (9º ano publicado),3639,3340
+Formatação,lista de perfis incompletos,3639,476

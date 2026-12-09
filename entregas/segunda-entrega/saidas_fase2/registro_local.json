@@ -1,0 +1,35 @@
+{
+  "descricao": {
+    "escolas_tdi_publicas": 224,
+    "escolas_com_af": 132,
+    "escolas_af_municipal": 94,
+    "escolas_af_estadual": 37,
+    "escolas_af_federal": 1
+  },
+  "exploracao": {
+    "escolas_completas": 105,
+    "maior_salto_6a7": 50,
+    "maior_salto_7a8": 26,
+    "maior_salto_8a9": 29,
+    "spearman_6_9": 0.34,
+    "spearman_8_9": 0.55
+  },
+  "qualidade": {
+    "escolas_recorte": 132,
+    "escolas_quatro_taxas": 105,
+    "percentual_quatro_taxas": 79.5,
+    "escolas_um_ano": 12
+  },
+  "qualidade_consistencia": {
+    "percentual_dentro_2pp": 94.3,
+    "diferenca_media_pp": 0.72,
+    "escolas_acima_2pp": 6
+  },
+  "qualidade_coerencia": {
+    "oferta_af_censo": 132,
+    "taxa_af_tdi": 132,
+    "perdidas_juncao": 0,
+    "divergencia_dependencia": 0,
+    "divergencia_localizacao": 0
+  }
+}

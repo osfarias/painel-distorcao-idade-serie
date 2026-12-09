@@ -1,0 +1,37 @@
+# Dependências do projeto: notebooks das fases 1 a 4 e painel.
+# Ambiente de referência: Python 3.12 (com 3.14 o pip pode trazer versões incompatíveis)
+#
+# Instalação (dentro do ambiente virtual):
+#   pip install -r requirements.txt
+
+# Dados e estatística
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+scikit-learn>=1.4,<2.0
+
+# Leitura do TDI (XLSX)
+openpyxl>=3.1,<4.0
+
+# Gráficos dos notebooks
+matplotlib>=3.8,<4.0
+
+# Download dos microdados (notebook de coleta)
+requests>=2.31
+urllib3>=2.0
+# Usa os certificados do sistema operacional; ajuda em redes com proxy (opcional)
+truststore>=0.9
+
+# Painel, nas versões em que foi desenvolvido.
+# Versões mais novas do Panel cortam o texto das abas.
+panel==1.9.5
+bokeh==3.9.2
+plotly==6.9.0
+
+# Execução dos notebooks
+jupyterlab>=4.0
+ipykernel>=6.29
+nbformat>=5.9
+
+# Registro de experimentos (opcional): sem o wandb os notebooks gravam só os arquivos locais.
+# wandb>=0.16

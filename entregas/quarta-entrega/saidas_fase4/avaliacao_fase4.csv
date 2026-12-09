@@ -1,0 +1,8 @@
+criterio,resultado
+RMSE médio da regressão menor que o do trivial,sim
+Regressão vence na maioria das dobras pareadas,50 de 50
+Vantagem mantida com dobras por município,sim
+R² médio fora da amostra,0.075
+k escolhido e silhueta,4 e 0.289
+"ARI médio entre 20 sementes (mínimo exigido 0,90)",0.993
+Escolas de fronteira (silhueta negativa),345

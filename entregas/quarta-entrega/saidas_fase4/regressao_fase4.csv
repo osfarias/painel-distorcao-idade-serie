@@ -1,0 +1,6 @@
+teste,modelo,rmse,rmse_dp,mae,r2,r2_dp
+repetida,trivial,22.52,0.88,16.17,-0.003,0.005
+repetida,linear,21.62,0.76,15.78,0.075,0.02
+por município,trivial,22.44,2.35,16.19,-0.01,0.009
+por município,linear,21.66,1.88,15.84,0.055,0.041
+repetida,linear + rede + localização,20.91,0.79,15.38,0.135,0.033
