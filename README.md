@@ -11,6 +11,13 @@ coleta/
   coleta_automatizada_tdi_escolas_2020_2025.ipynb   baixa os dados do INEP
   tabelas-censo-escolar/                            recebe os arquivos baixados (fora do Git)
 entregas/
+  documentos/
+    aplicacao-de-tecnicas-de-ml-dados-educacionais-CRISP-DM-Fase1.pdf
+    aplicacao-de-tecnicas-de-ml-dados-educacionais-CRISP-DM-Fase2.pdf
+    aplicacao-de-tecnicas-de-ml-dados-educacionais-CRISP-DM-Fase3.pdf
+    aplicacao-de-tecnicas-de-ml-dados-educacionais-CRISP-DM-Fase4.pdf
+    osevaldo-entrega-projeto-final-fases-CRISP-DM.pdf
+    sumario-executivo-do-painel-de-distorcao-idade-serie-crisp-dm.docx.pdf
   primeira-entrega/    documento da fase 1
   segunda-entrega/     documento da fase 2, notebooks 01 e 02 e saidas_fase2/
   terceira-entrega/    documento da fase 3, notebook 03 e saidas_fase3/
