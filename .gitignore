@@ -15,8 +15,8 @@ wandb/
 # (o .gitkeep mantém a pasta tabelas-censo-escolar, que o notebook de coleta usa para achar a raiz)
 coleta/tabelas-censo-escolar/*
 !coleta/tabelas-censo-escolar/.gitkeep
-# coleta/dados-reduzidos/
-# coleta/dados-reduzidos-automatizado/
+coleta/dados-reduzidos/
+coleta/dados-reduzidos-automatizado/
 
 # Pacotes compactados e rascunhos
 *.zip
