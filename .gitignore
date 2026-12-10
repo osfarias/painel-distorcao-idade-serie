@@ -11,7 +11,7 @@ __pycache__/
 # Registros offline do wandb
 wandb/
 
-# Dados brutos do Censo Escolar e do INEP: baixados pelo notebook de coleta em razão da cota de upload padrão do github
+# Dados brutos do Censo Escolar e do INEP: baixados pelo notebook de coleta em razão da cota de upload padrão (100MB) do github
 # (o .gitkeep mantém a pasta tabelas-censo-escolar, que o notebook de coleta usa para achar a raiz)
 coleta/tabelas-censo-escolar/*
 !coleta/tabelas-censo-escolar/.gitkeep
