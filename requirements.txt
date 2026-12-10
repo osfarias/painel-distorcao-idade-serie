@@ -1,5 +1,5 @@
 # Dependências do projeto: notebooks das fases 1 a 4 e painel.
-# Ambiente de referência: Python 3.12 (com 3.14 o pip pode trazer versões incompatíveis)
+# Ambiente de referência: Python 3.12 ( com 3.14 o pip pode trazer versões incompatíveis)
 #
 # Instalação (dentro do ambiente virtual):
 #   pip install -r requirements.txt
