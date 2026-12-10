@@ -89,7 +89,7 @@ CORES_GRUPO = {
 }
 SEM_GRUPO = 'Sem grupo'
 
-# Paleta inspirada no QEdu: azul-marinho nos títulos e números, azul nas ações,
+# Paleta inspirada na plataforma QEdu (https://qedu.org.br/): azul-marinho nos títulos e números, azul nas ações,
 # cinzas claros no texto de apoio e fundo quase branco.
 COR_TITULO = '#1E3A8A'
 COR_ACAO = '#2563EB'
@@ -517,7 +517,7 @@ CSS_PAINEL += """
 """
 # FIX.
 
-# FIX: Issue: os cartões das séries não traziam o ícone dos alunos da prévia escolhida (modelo A).
+# FIX: Issue: os cartões das séries não traziam o ícone dos alunos da prévia escolhida  (modelo A).
 # Ícone do tamanho do texto, alinhado à linha, com um pequeno espaço antes do número.
 CSS_PAINEL += """
 .icone-alunos { width: 1.05em; height: 1.05em; vertical-align: -0.17em; margin-right: 5px; }
