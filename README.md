@@ -85,5 +85,5 @@ O painel lê `entregas/quarta-entrega/saidas_fase4/` e confere o MD5 de cada arq
 
 ## Observações
 
-- Os notebooks guardam as saídas da execução original. Os caminhos que apareciam nas saídas foram trocados por `<raiz-do-repositorio>`.
-- Os dados brutos do INEP (`coleta/tabelas-censo-escolar/`) não fazem parte do repositório.
+1. Os notebooks guardam as saídas da execução original. Os caminhos que apareciam nas saídas foram trocados por `<raiz-do-repositorio>`.
+2. Os dados brutos do INEP (`coleta/tabelas-censo-escolar/`) não fazem parte do repositório.
