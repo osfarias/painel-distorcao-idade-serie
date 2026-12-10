@@ -2,14 +2,16 @@
 .venv/
 venv/
 env/
-
+# .
 # Python e Jupyter
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+# .
 
 # Registros offline do wandb
 wandb/
+# .
 
 # Dados brutos do Censo Escolar e do INEP: baixados pelo notebook de coleta em razão da cota de upload padrão (100MB) do github
 # (o .gitkeep mantém a pasta tabelas-censo-escolar, que o notebook de coleta usa para achar a raiz)
@@ -17,18 +19,23 @@ coleta/tabelas-censo-escolar/*
 !coleta/tabelas-censo-escolar/.gitkeep
 coleta/dados-reduzidos/
 coleta/dados-reduzidos-automatizado/
+# .
 
 # Pacotes compactados e rascunhos
 *.zip
+# .
 
 # Saídas antigas do painel (versões numeradas)
 entregas/painel/saidas_fase5/*_v[0-9]*
+# .
 
 # Arquivos de sistema e editor
 .DS_Store
 .vscode/
 .idea/
+# .
 
 # Notebooks duplicados ou de estudo, fora da entrega
 entregas/terceira-entrega/estudos-para-apresentar-fase-3.ipynb
 entregas/painel/painel.ipynb
+# .
