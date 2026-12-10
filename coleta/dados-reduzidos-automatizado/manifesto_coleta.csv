@@ -1,0 +1,4 @@
+fonte,ano,situacao,url,arquivo_original,sha256_original,arquivo_reduzido,escolas,colunas,colunas_substituidas,data_execucao
+escolas,2025,ok,https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip,Tabela_Escola_2025_V2.csv,f737d25dc5e80879e08f868d06d55f2bc1178cbb893dc14589a2123151f5b523,escolas_sao_luis_2025.csv,331,290,nenhuma,2026-12-10T08:06:57
+matriculas,2025,ok,https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip,Tabela_Matricula_2025_V2.csv,8669605094c7ea797a33cbec8ef1490c57f094f2dc6d8bbb1964a6522adb57f0,matriculas_sao_luis_2025.csv,323,242,nenhuma,2026-12-10T08:07:00
+tdi,2025,ok,https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/TDI_2025_ESCOLAS.zip,TDI_ESCOLAS_2025.xlsx,852a310c8029c1655e8a0e32e53e172be7f33e8bf4c364fad30613a88547914d,tdi_sao_luis_2025.csv,224,26,nenhuma,2026-12-10T08:06:53
